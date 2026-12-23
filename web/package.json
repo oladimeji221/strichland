@@ -1,0 +1,20 @@
+{
+  "name": "strichland-website",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "generate": "nuxt generate && node scripts/post-generate.mjs",
+    "generate:xampp": "NUXT_APP_BASE_URL=/strichland/web/.output/public/ nuxt generate && node scripts/post-generate.mjs",
+    "preview": "npx serve .output/public"
+  },
+  "dependencies": {
+    "@tiptap/extension-image": "^3.35.3",
+    "@tiptap/pm": "^3.35.3",
+    "@tiptap/starter-kit": "^3.35.3",
+    "@tiptap/vue-3": "^3.35.3",
+    "nuxt": "^4.7.1",
+    "vue": "^3.5.48",
+    "vue-router": "^5.7.6"
+  }
+}
