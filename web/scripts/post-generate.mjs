@@ -10,7 +10,8 @@ import { fileURLToPath } from 'node:url'
 import site from '../site.config.js'
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..')
-const out = resolve(root, '.output/public')
+// .output/public normally; dist/ when a host preset (e.g. netlify-static) was used
+const out = [resolve(root, '.output/public'), resolve(root, 'dist')].find((d) => existsSync(resolve(d, 'index.html'))) || resolve(root, '.output/public')
 const base = (process.env.NUXT_APP_BASE_URL || '/').replace(/\/?$/, '/')
 const fail = (msg) => { console.error(`post-generate: ${msg}`); process.exit(1) }
 

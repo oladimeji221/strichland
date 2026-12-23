@@ -7,6 +7,8 @@
 
 [build.environment]
   NODE_VERSION = "22"
+  # plain static output in .output/public (otherwise Nuxt auto-picks netlify-static and writes to dist/)
+  NITRO_PRESET = "static"
 
 # Old WordPress addresses (mirrors web/public/.htaccess)
 [[redirects]]
