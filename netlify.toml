@@ -1,0 +1,45 @@
+# Netlify preview build. Netlify serves the static pages only: it cannot run PHP, so the
+# dashboard (/admin), contact/newsletter forms and live content updates need the cPanel host.
+[build]
+  base = "web"
+  command = "npm run generate"
+  publish = ".output/public"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+# Old WordPress addresses (mirrors web/public/.htaccess)
+[[redirects]]
+  from = "/our-team"
+  to = "/team"
+  status = 301
+
+[[redirects]]
+  from = "/strichland-law-practice-2026-h1"
+  to = "/resources/strichland-law-practice-2026-h1"
+  status = 301
+
+[[redirects]]
+  from = "/the-price-of-institutional-negligence"
+  to = "/resources/the-price-of-institutional-negligence"
+  status = 301
+
+[[redirects]]
+  from = "/taxation-of-multinational-enterprises-under-nigerias-new-tax-regime"
+  to = "/resources/taxation-of-multinational-enterprises-under-nigerias-new-tax-regime"
+  status = 301
+
+[[redirects]]
+  from = "/from-bare-land-to-reality-supporting-dreams-through-with-the-right-legal-foundation"
+  to = "/resources/from-bare-land-to-reality-supporting-dreams-through-with-the-right-legal-foundation"
+  status = 301
+
+[[redirects]]
+  from = "/legal-advisory-on-obtaining-eligible-customer-status-at-nerc"
+  to = "/resources/legal-advisory-on-obtaining-eligible-customer-status-at-nerc"
+  status = 301
+
+[[redirects]]
+  from = "/beyond-the-courtroom-how-we-balance-excellence-with-life-at-strichland-firm"
+  to = "/resources/beyond-the-courtroom-how-we-balance-excellence-with-life-at-strichland-firm"
+  status = 301
