@@ -58,8 +58,8 @@ Old WordPress addresses (`/our-team`, the article URLs, `/wp-admin`) redirect to
 ## Under construction mode
 
 Build with `UNDER_CONSTRUCTION=1` (e.g. `UNDER_CONSTRUCTION=1 npm run generate`) and every public
-address shows a branded holding page with the firm's phone, WhatsApp, email, office and hours (taken
-from `seed/content.json`). Search engines are asked not to index it. On cPanel the dashboard
+address shows a plain white page reading "This website is under construction." Search engines are
+asked not to index it. On cPanel the dashboard
 (`/admin`) and the API keep working, so staff can prepare content before launch.
 
 The page itself is `scripts/under-construction.html`. The Netlify preview has the flag switched on in
