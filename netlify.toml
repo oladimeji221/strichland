@@ -9,6 +9,9 @@
   NODE_VERSION = "22"
   # plain static output in .output/public (otherwise Nuxt auto-picks netlify-static and writes to dist/)
   NITRO_PRESET = "static"
+  # Shows the "under construction" holding page on every address. Delete this line (or set it
+  # to "0") and redeploy to show the full website.
+  UNDER_CONSTRUCTION = "1"
 
 # Old WordPress addresses (mirrors web/public/.htaccess)
 [[redirects]]

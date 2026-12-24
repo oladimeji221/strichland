@@ -55,6 +55,16 @@ Later updates: upload the new build over the old one. **Never delete or overwrit
 
 Old WordPress addresses (`/our-team`, the article URLs, `/wp-admin`) redirect to the new pages. The rules are in `public/.htaccess`.
 
+## Under construction mode
+
+Build with `UNDER_CONSTRUCTION=1` (e.g. `UNDER_CONSTRUCTION=1 npm run generate`) and every public
+address shows a branded holding page with the firm's phone, WhatsApp, email, office and hours (taken
+from `seed/content.json`). Search engines are asked not to index it. On cPanel the dashboard
+(`/admin`) and the API keep working, so staff can prepare content before launch.
+
+The page itself is `scripts/under-construction.html`. The Netlify preview has the flag switched on in
+`netlify.toml`; delete that line and redeploy to show the full site.
+
 ## How content flows
 
 - Pages are pre-rendered at build time with the content from `CONTENT_URL`, or from `seed/content.json` if it isn't set.
