@@ -37,7 +37,7 @@
    "label": "Core practice areas"
   },
   {
-   "value": 12,
+   "value": 9,
    "suffix": "",
    "label": "Lawyers on the team"
   }
@@ -58,24 +58,6 @@
     "Corporate commercial",
     "Real estate",
     "Start-up advisory"
-   ],
-   "hidden": false
-  },
-  {
-   "id": "abdullahi-adewoyin",
-   "name": "Abdullahi Adewoyin",
-   "role": "Senior Associate",
-   "group": "Lawyers",
-   "photo": "media/team/abdullahi-adewoyin.webp",
-   "bio": "Abdullahi Adewoyin is a Senior Associate at Strichland Law Practice, where he advises individuals, corporate entities, financial institutions, and businesses on a broad range of legal and commercial matters. His practice spans civil and commercial litigation, corporate and commercial law, banking and finance, debt recovery, real estate and property law, contract drafting and review, alternative dispute resolution (ADR), regulatory compliance, and legal advisory.\n\nHe is dedicated to delivering practical, commercially focused, and strategic legal solutions tailored to each client’s objectives. In his role, Abdullahi represents clients in civil and commercial disputes before courts and other dispute resolution forums, drafts and negotiates commercial agreements, conducts legal due diligence, advises on regulatory and compliance matters, and provides legal support on complex business, financial, and property transactions. His ability to combine sound legal analysis with a practical understanding of commercial realities enables him to effectively manage complex legal issues and protect his clients’ interests. Committed to excellence, professionalism, and integrity, Abdullahi adopts a client-centred approach to every engagement, delivering timely, efficient, and results-oriented legal services that help clients navigate legal and regulatory challenges with confidence.",
-   "email": "",
-   "linkedin": "",
-   "focus": [
-    "Civil & commercial litigation",
-    "Banking & finance",
-    "Debt recovery",
-    "Real estate",
-    "ADR"
    ],
    "hidden": false
   },
@@ -171,39 +153,6 @@
    "focus": [
     "Litigation",
     "Dispute resolution"
-   ],
-   "hidden": false
-  },
-  {
-   "id": "victoria-ogundepo",
-   "name": "Victoria Ogundepo",
-   "role": "Junior Associate",
-   "group": "Lawyers",
-   "photo": "media/team/victoria-ogundepo.webp",
-   "bio": "Victoria Ogundepo is an Associate in the Corporate-Commercial Department at Strichland Law Practice, where she advises clients on corporate and commercial transactions. Her practice covers share and asset acquisitions, corporate restructuring and business advisory. She conducts legal due diligence, prepares and reviews transaction documents, and advises clients on regulatory requirements and governance obligations.\n\nVictoria holds a Bachelor of Laws (LL.B.) degree from Lagos State University and her B.L. qualification from the Nigerian Law School, Bwari. Her professional interests include corporate governance, intellectual property, technology law and artificial intelligence governance.\n\nShe approaches every matter with a clear understanding of the client’s commercial objectives, delivering well-researched, practical advice that helps clients manage risk and move transactions forward with confidence.",
-   "email": "",
-   "linkedin": "",
-   "focus": [
-    "M&A",
-    "Corporate restructuring",
-    "Due diligence",
-    "Technology & AI governance"
-   ],
-   "hidden": false
-  },
-  {
-   "id": "ayomide-olowosile",
-   "name": "Ayomide Olowosile",
-   "role": "Junior Associate",
-   "group": "Lawyers",
-   "photo": "media/team/ayomide-olowosile.webp",
-   "bio": "Ayomide Olowosile is a Junior Associate in the Corporate and Commercial Practice Unit. She supports clients on commercial agreements, corporate transactions, corporate governance and regulatory compliance.\n\nHer work includes legal research, drafting and reviewing agreements, and preparing policies that address clients’ commercial and operational needs.\n\nAyomide obtained her Bachelor of Laws (LL.B.) degree from the University of Lagos and her Barrister-at-Law (B.L.) qualification from the Nigerian Law School, where she graduated with First Class Honours. She has also completed the professional examinations of the Institute of Chartered Secretaries and Administrators of Nigeria (ICSAN).\n\nHer practice interests span corporate and commercial law, company secretarial practice, corporate governance and regulatory compliance. She is committed to providing clear and practical legal support that reflects each client’s business objectives and legal obligations.",
-   "email": "",
-   "linkedin": "",
-   "focus": [
-    "Commercial agreements",
-    "Company secretarial",
-    "Corporate governance"
    ],
    "hidden": false
   },
