@@ -3,7 +3,7 @@ import { careers } from '~/content/firm'
 import { workspace, study, creche } from '~/content/images'
 usePage({
   title: 'Legal Careers in Lagos | Strichland Law Practice',
-  description: 'Build your legal career at Strichland Law Practice, Ikeja GRA — a meritocracy with mentorship, HMO, pension and real work from day one. See open roles and apply.',
+  description: 'Build your legal career at Strichland Law Practice, Ikeja GRA: a meritocracy with mentorship, HMO, pension and real work from day one. See open roles and apply.',
   path: '/careers',
   crumbs: [{ name: 'Careers', path: '/careers' }],
 })
@@ -41,6 +41,7 @@ const pad = (n) => String(n).padStart(2, '0')
     </section>
 
     <section class="section paper">
+      <LawArt name="quill" class="la-l la-m" />
       <div class="wrap">
         <p class="eyebrow" v-reveal>Why work with us</p>
         <div class="cr__ben">
@@ -53,6 +54,7 @@ const pad = (n) => String(n).padStart(2, '0')
     </section>
 
     <section id="apply" class="section cr__apply">
+      <LawArt name="gavel" class="la-l la-b" />
       <div class="wrap cr__ag">
         <div>
           <p class="eyebrow" v-reveal>Open roles</p>

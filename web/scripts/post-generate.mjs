@@ -22,6 +22,7 @@ const shell = ['200.html', 'index.html'].map((f) => resolve(out, f)).find(exists
 cpSync(resolve(root, 'api'), resolve(out, 'api'), { recursive: true })
 copyFileSync(shell, resolve(out, 'api/_template.html'))
 copyFileSync(resolve(root, 'seed/content.json'), resolve(out, 'api/_seed.json'))
+copyFileSync(resolve(root, 'seed/comments.json'), resolve(out, 'api/_seed-comments.json'))
 
 const walk = (dir) => readdirSync(dir).flatMap((f) => {
   const p = join(dir, f)

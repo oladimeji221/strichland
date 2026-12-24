@@ -41,6 +41,7 @@ defineProps({ name: { type: String, required: true } })
     <template v-else-if="name === 'eye-off'"><path d="M3 3l18 18M10.6 6.1A9.8 9.8 0 0 1 12 6c5 0 8.5 4 9.5 6a12 12 0 0 1-2.6 3.4M6.6 7.6A12.6 12.6 0 0 0 2.5 12c1 2 4.5 6 9.5 6a9.6 9.6 0 0 0 4.4-1.1M9.9 9.9a3 3 0 0 0 4.2 4.2" /></template>
     <template v-else-if="name === 'doc'"><path d="M6 3h8l4 4v14H6Z" /><path d="M14 3v4h4M9 12h6M9 16h6" /></template>
     <template v-else-if="name === 'chart'"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2" /></template>
+    <template v-else-if="name === 'chat'"><path d="M4 5h16v11H9l-5 4Z" /><path d="M8 9.5h8M8 12.5h5" /></template>
     <template v-else-if="name === 'menu'"><path d="M4 7h16M4 12h16M4 17h16" /></template>
   </svg>
 </template>

@@ -18,12 +18,13 @@ const pad = (n) => String(n).padStart(2, '0')
     </PageHero>
 
     <section class="section">
+      <LawArt name="scales" class="la-r la-t" />
       <div class="wrap">
         <div class="cards">
           <NuxtLink v-for="(a, i) in practiceAreas" :key="a.slug" v-reveal="(i % 3) * 90" :to="`/practice-areas/${a.slug}`" class="card">
             <div class="card__media"><img :src="practiceImages[a.slug]" :alt="a.title" loading="lazy" /></div>
             <div class="card__body">
-              <span class="mono">{{ pad(i + 1) }} — {{ a.tagline }}</span>
+              <span class="mono">{{ pad(i + 1) }} · {{ a.tagline }}</span>
               <h2 class="card__t">{{ a.title }}</h2>
               <p>{{ a.intro }}</p>
               <span class="card__go"><Icon name="arrow-up-right" /></span>

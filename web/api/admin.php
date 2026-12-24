@@ -177,6 +177,27 @@ if ($action === 'file' && $method === 'GET') {
     fail('File not found.', 404);
 }
 
+// ── comments ─────────────────────────────────────────────────────────────────
+if ($action === 'comments' && $method === 'GET') {
+    require_auth();
+    json_out(load_comments());
+}
+
+if ($action === 'comment' && $method === 'POST') {
+    require_auth();
+    $in = body_json();
+    $id = (string) ($in['id'] ?? '');
+    $all = load_comments();
+    foreach ($all as $i => $c) {
+        if (($c['id'] ?? '') !== $id) continue;
+        if (!empty($in['delete'])) array_splice($all, $i, 1);
+        else $all[$i]['status'] = ($in['status'] ?? '') === 'approved' ? 'approved' : 'pending';
+        write_json('comments.json', array_values($all));
+        json_out(array_values($all));
+    }
+    fail('Comment not found.', 404);
+}
+
 fail('Unknown request.', 404);
 
 // ── validation for each section ─────────────────────────────────────────────

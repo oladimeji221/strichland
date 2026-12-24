@@ -73,7 +73,7 @@ const waLink = (m) => {
             <span class="msg__dot" aria-hidden="true" />
             <span class="al__main">
               <span class="al__title">{{ m.name }} <span v-if="!m.read" class="pill pill--new">New</span></span>
-              <span class="al__meta"><span class="pill">{{ m.type === 'application' ? 'Application' : 'Enquiry' }}</span>{{ m.topic || '—' }}<span v-if="m.file">· CV attached</span></span>
+              <span class="al__meta"><span class="pill">{{ m.type === 'application' ? 'Application' : 'Enquiry' }}</span>{{ m.topic || 'No topic' }}<span v-if="m.file">· CV attached</span></span>
             </span>
             <time class="msg__time">{{ when(m.date) }}</time>
           </button>

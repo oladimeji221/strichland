@@ -9,7 +9,7 @@ export const practiceAreas = [
     title: 'Corporate Commercial Law',
     tagline: 'Comprehensive business legal services',
     intro:
-      'Our corporate team provides strategic legal counsel to businesses of all sizes, from start-ups to established corporations. Business law is more than compliance — it is about positioning your company for sustainable growth and success.',
+      'Our corporate team provides strategic legal counsel to businesses of all sizes, from start-ups to established corporations. Business law is more than compliance. It is about positioning your company for sustainable growth and success.',
     groups: [
       {
         title: 'Services include',
@@ -117,7 +117,7 @@ export const practiceAreas = [
     ],
     edge: {
       label: 'Built to scale',
-      text: 'The right structure on day one saves founders time, money and disputes later — we set you up to raise, hire and grow with confidence.',
+      text: 'The right structure on day one saves founders time, money and disputes later. We set you up to raise, hire and grow with confidence.',
     },
   },
   {
@@ -179,7 +179,7 @@ export const practiceAreas = [
     ],
     edge: {
       label: 'Both sides of the table',
-      text: 'Advising employers and employees alike gives us a complete view of how workplace disputes start — and how to resolve them.',
+      text: 'Advising employers and employees alike gives us a complete view of how workplace disputes start, and how to resolve them.',
     },
   },
   {
@@ -188,7 +188,7 @@ export const practiceAreas = [
     title: 'Criminal Law',
     tagline: 'Strong criminal defence advocacy',
     intro:
-      'When facing criminal charges, you need experienced advocates who will fight tirelessly to protect your rights and your freedom — while maintaining the highest professional standards.',
+      'When facing criminal charges, you need experienced advocates who will fight tirelessly to protect your rights and your freedom, while maintaining the highest professional standards.',
     groups: [
       {
         title: 'Services include',
@@ -283,41 +283,41 @@ export const firm = {
   multidisciplinary:
     'Our lawyers have multidisciplinary experience across diverse areas of law and have been internationally recognised and awarded across different sectors. We often draw on our business background to address legal issues.',
   mission:
-    "To provide exceptional legal services that protect our clients' interests, advance their goals and contribute to their long-term success — delivering practical, strategic solutions with integrity, professionalism and unwavering dedication.",
+    "To provide exceptional legal services that protect our clients' interests, advance their goals and contribute to their long-term success, delivering practical, strategic solutions with integrity, professionalism and unwavering dedication.",
   vision: 'To be a trusted legal partner of choice in Nigeria and across international borders.',
   fees: 'We operate an open and structured legal fee plan, so there are no hidden charges or surprises for our clients.',
 }
 
 export const whyUs = [
   { title: 'Deep industry knowledge', text: 'Our lawyers understand the nuances of each practice area and the sectors our clients operate in.' },
-  { title: 'Personalised service', text: 'Direct access to experienced partners and excellent lawyers — never a faceless file number.' },
+  { title: 'Personalised service', text: 'Direct access to experienced partners and excellent lawyers, never a faceless file number.' },
   { title: 'Practical solutions', text: 'We focus on achieving your objectives efficiently and cost-effectively.' },
   { title: 'Local expertise', text: 'In-depth understanding of Nigerian laws, courts, regulators and the business environment.' },
 ]
 
 export const values = [
-  { title: 'Professionalism', text: 'To some, professionalism is the way you dress. At Strichland it is so much more — the way we think, the way we act, and a client experience that is unmatched.' },
+  { title: 'Professionalism', text: 'To some, professionalism is the way you dress. At Strichland it is so much more: the way we think, the way we act, and a client experience that is unmatched.' },
   { title: 'Integrity', text: 'Our word is our bond. We take responsibility and respect our clients, colleagues and co-workers, with honesty as our watchword.' },
-  { title: 'Quick turnaround', text: 'As far as it depends on us, you have our assurance of a quick turnaround — usually 24 hours to deliver your work or give you a status update.' },
+  { title: 'Quick turnaround', text: 'As far as it depends on us, you have our assurance of a quick turnaround, usually 24 hours to deliver your work or give you a status update.' },
   { title: 'Teamwork', text: 'The foundation of our practice. We synergise to achieve a joint and common goal in the resolution of your legal issues.' },
-  { title: 'Diversity', text: 'We recruit and retain lawyers of every age, tribe and gender, with different backgrounds and perspectives — for richer strategy on every matter.' },
-  { title: 'Respect', text: 'Within and outside the firm, respect is our hallmark — for every client, colleague and friend who comes our way.' },
+  { title: 'Diversity', text: 'We recruit and retain lawyers of every age, tribe and gender, with different backgrounds and perspectives, for richer strategy on every matter.' },
+  { title: 'Respect', text: 'Within and outside the firm, respect is our hallmark, for every client, colleague and friend who comes our way.' },
   { title: 'Fair play', text: 'All our work is conducted with the ethics of the legal profession in mind. We play by the rules and win fairly.' },
 ]
 
 export const process = [
-  { title: 'Schedule a time', text: 'Call, WhatsApp or send us a message. We confirm a consultation slot that works for you — in person at Ikeja GRA or online.' },
+  { title: 'Schedule a time', text: 'Call, WhatsApp or send us a message. We confirm a consultation slot that works for you, in person at Ikeja GRA or online.' },
   { title: 'Meet your lawyers', text: 'Tell us what is at stake. We listen carefully, ask the right questions and explain your options in plain language.' },
-  { title: 'Plan for success', text: 'You receive a clear strategy, a transparent fee plan and a dedicated team — then we get to work and keep you updated.' },
+  { title: 'Plan for success', text: 'You receive a clear strategy, a transparent fee plan and a dedicated team. Then we get to work and keep you updated.' },
 ]
 
 export const careers = {
   intro:
-    'We are seeking talented lawyers and support staff who share our commitment to excellence and client service — a collaborative environment where you can grow your career while making a meaningful contribution to our clients’ success.',
+    'We are seeking talented lawyers and support staff who share our commitment to excellence and client service. We offer a collaborative environment where you can grow your career while making a meaningful contribution to our clients’ success.',
   standOut: [
-    { title: 'We are a meritocracy', text: 'There is no work reserved for “new wigs” — only work for all to do. Demonstrate excellence, knowledge and the ability to link legal issues with principle, and you will do the work of a Senior Associate. You will not wait 8–10 years before doing interesting work.' },
+    { title: 'We are a meritocracy', text: 'There is no work reserved for “new wigs”, only work for all to do. Demonstrate excellence, knowledge and the ability to link legal issues with principle, and you will do the work of a Senior Associate. You will not wait 8–10 years before doing interesting work.' },
     { title: 'A melting pot of talent', text: 'We provide the ground for your talents to meet opportunity. We support innovation and admire the uniqueness each of our lawyers brings.' },
-    { title: 'We celebrate — and dress down on Fridays', text: 'We celebrate our achievements, our lawyers and our milestones. And just as we love our work, we love our weekends too.' },
+    { title: 'We celebrate, and dress down on Fridays', text: 'We celebrate our achievements, our lawyers and our milestones. And just as we love our work, we love our weekends too.' },
   ],
   benefits: [
     { title: 'Professional growth', items: ['Mentorship from experienced partners', 'Continuing education and training', 'Clear advancement paths', 'Exposure to diverse, complex matters'] },

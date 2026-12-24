@@ -7,6 +7,7 @@ const state = reactive({
   csrf: '',
   content: null,
   unread: 0,
+  pendingComments: 0,
   toast: null,
 })
 let toastTimer = 0
@@ -56,8 +57,9 @@ export function useAdmin() {
 
   async function refreshUnread() {
     try {
-      const list = await api('messages')
-      state.unread = list.filter((m) => !m.read).length
+      const [msgs, comments] = await Promise.all([api('messages'), api('comments')])
+      state.unread = msgs.filter((m) => !m.read).length
+      state.pendingComments = comments.filter((c) => c.status === 'pending').length
     } catch {}
   }
 

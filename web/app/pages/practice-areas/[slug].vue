@@ -49,6 +49,7 @@ usePage({
     </PageHero>
 
     <section class="section pa">
+      <LawArt name="portico" class="la-r la-b" />
       <div class="wrap pa__grid">
         <div class="pa__main">
           <figure class="media pa__img" v-reveal:clip><img :src="practiceImages[area.slug]" :alt="area.title" width="800" height="533" /></figure>
@@ -139,7 +140,7 @@ usePage({
 .next:hover::before { transform: none; }
 .next__in { position: relative; display: flex; flex-direction: column; gap: 14px; }
 .next .mono { color: var(--lime); transition: color 0.5s; }
-.next__t { display: flex; align-items: center; gap: 0.3em; font-size: clamp(36px, 6vw, 96px); letter-spacing: -0.05em; line-height: 1; font-weight: 500; transition: color 0.5s; }
+.next__t { display: flex; align-items: center; gap: 0.3em; font-size: clamp(36px, 6vw, 96px); letter-spacing: -0.03em; line-height: 1; font-weight: 500; transition: color 0.5s; }
 .next__t svg { width: 0.6em; height: 0.6em; transition: transform 0.6s var(--ease); }
 .next:hover .next__t, .next:hover .mono { color: var(--night); }
 .next:hover .next__t svg { transform: translateX(12px); }

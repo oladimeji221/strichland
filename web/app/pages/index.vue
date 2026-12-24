@@ -24,6 +24,7 @@ const pad = (n) => String(n).padStart(2, '0')
 
     <!-- the firm -->
     <section class="section intro">
+      <LawArt name="portico" class="la-l la-b" />
       <div class="wrap intro__grid">
         <div>
           <p class="eyebrow" v-reveal>The firm</p>
@@ -47,6 +48,7 @@ const pad = (n) => String(n).padStart(2, '0')
 
     <!-- practice areas -->
     <section class="section practice">
+      <LawArt name="scales" class="la-r la-t" />
       <div class="wrap">
         <div class="head">
           <div>
@@ -65,6 +67,7 @@ const pad = (n) => String(n).padStart(2, '0')
 
     <!-- why us -->
     <section class="section paper why">
+      <LawArt name="column" class="la-l la-m" />
       <div class="wrap">
         <div class="why__grid">
           <div class="why__intro">
@@ -72,7 +75,7 @@ const pad = (n) => String(n).padStart(2, '0')
             <h2 class="lines" v-reveal><span class="ln"><span>Counsel that</span></span><span class="ln"><span>moves at the</span></span><span class="ln"><span><em>speed of business.</em></span></span></h2>
             <div class="why__promise" v-reveal>
               <p class="mono">The Strichland guarantee</p>
-              <p>As far as it depends on us, you get a quick turnaround — usually <strong>within 24 hours</strong> — to deliver your work or update you on it. And our fee plan is open and structured: no hidden charges, no surprises.</p>
+              <p>As far as it depends on us, you get a quick turnaround, usually <strong>within 24 hours</strong>, to deliver your work or update you on it. And our fee plan is open and structured: no hidden charges, no surprises.</p>
             </div>
           </div>
           <ol class="why__list">
@@ -93,13 +96,14 @@ const pad = (n) => String(n).padStart(2, '0')
           <p class="eyebrow" v-reveal>Inside the firm</p>
           <h2 class="lines" v-reveal><span class="ln"><span>A modern home for</span></span><span class="ln"><span><em>serious work.</em></span></span></h2>
         </div>
-        <p class="lead" v-reveal="100">Meet us at our Ikeja GRA office — a library, private meeting rooms and a boardroom built for focused, confidential conversations.</p>
+        <p class="lead" v-reveal="100">Meet us at our Ikeja GRA office, with a library, private meeting rooms and a boardroom built for focused, confidential conversations.</p>
       </div>
       <OfficeStrip />
     </section>
 
     <!-- team -->
     <section v-if="lead" class="section dark team">
+      <LawArt name="quill" class="la-r la-m" />
       <div class="grid-bg" aria-hidden="true" />
       <div class="wrap">
         <div class="team__lead">
@@ -126,6 +130,7 @@ const pad = (n) => String(n).padStart(2, '0')
 
     <!-- process -->
     <section class="section process">
+      <LawArt name="gavel" class="la-r la-b" />
       <div class="wrap">
         <div class="head">
           <div>
@@ -146,6 +151,7 @@ const pad = (n) => String(n).padStart(2, '0')
 
     <!-- resources -->
     <section v-if="latest.length" class="section paper latest">
+      <LawArt name="books" class="la-l la-t" />
       <div class="wrap">
         <div class="head">
           <div>

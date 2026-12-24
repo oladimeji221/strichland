@@ -4,7 +4,7 @@ defineEmits(['open'])
 </script>
 
 <template>
-  <button type="button" class="tc" :class="{ 'tc--lead': lead }" :aria-label="`${m.name}, ${m.role} — read profile`" @click="$emit('open', m)">
+  <button type="button" class="tc" :class="{ 'tc--lead': lead }" :aria-label="`${m.name}, ${m.role}. Read profile`" @click="$emit('open', m)">
     <div class="tc__media">
       <img v-if="m.photo" :src="asset(m.photo)" :alt="m.name" loading="lazy" width="720" height="826" />
       <div class="tc__focus" v-if="m.focus && m.focus.length">

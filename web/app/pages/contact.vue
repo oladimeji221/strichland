@@ -14,11 +14,12 @@ const mapSrc = computed(() => head.value ? `https://maps.google.com/maps?q=${enc
 
 <template>
   <div>
-    <PageHero eyebrow="Contact" :crumbs="[{ name: 'Contact' }]" lead="Tell us about your matter. We respond quickly — usually within one working day — and every enquiry is treated in confidence.">
+    <PageHero eyebrow="Contact" :crumbs="[{ name: 'Contact' }]" lead="Tell us about your matter. We respond quickly, usually within one working day, and every enquiry is treated in confidence.">
       <span class="ln"><span>Let's talk about</span></span><span class="ln"><span><em>your matter.</em></span></span>
     </PageHero>
 
     <section class="section ct">
+      <LawArt name="column" class="la-l la-b" />
       <div class="wrap ct__grid">
         <div class="ct__form" v-reveal>
           <p class="eyebrow">Request a consultation</p>

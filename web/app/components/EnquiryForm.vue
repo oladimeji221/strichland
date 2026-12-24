@@ -49,7 +49,7 @@ async function submit() {
   <div class="ef">
     <div v-if="state === 'done'" class="ef__done" role="status">
       <span class="ef__tick"><Icon name="check" /></span>
-      <p class="ef__done-t">{{ isApp ? 'Application received.' : 'Thank you — we have your request.' }}</p>
+      <p class="ef__done-t">{{ isApp ? 'Application received.' : 'Thank you. We have your request.' }}</p>
       <p class="muted">{{ isApp ? 'We review CVs on a rolling basis and will be in touch if there is a fit.' : 'A member of our team will contact you shortly, usually within one working day.' }}</p>
     </div>
     <form v-else novalidate @submit.prevent="submit">

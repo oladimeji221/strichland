@@ -99,6 +99,7 @@ onBeforeUnmount(() => window.removeEventListener('scroll', onScroll))
 
     <div class="wrap art__note">
       <p>This article is for general information only and does not constitute legal advice. For advice on your situation, <NuxtLink to="/contact">speak to one of our lawyers</NuxtLink>.</p>
+      <ArticleComments :slug="a.slug" />
     </div>
 
     <section v-if="related.length" class="section paper">
@@ -118,7 +119,7 @@ onBeforeUnmount(() => window.removeEventListener('scroll', onScroll))
 .art__head { position: relative; max-width: 1000px; }
 .art__meta { display: flex; flex-wrap: wrap; gap: 8px 22px; color: var(--muted-d); margin-bottom: 26px; }
 .art__cat { color: var(--lime); }
-.art__title { font-size: clamp(36px, 5vw, 76px); line-height: 1.04; letter-spacing: -0.045em; max-width: 20ch; }
+.art__title { font-size: clamp(36px, 5vw, 76px); line-height: 1.08; letter-spacing: -0.03em; max-width: 20ch; }
 .art__hero .lead { margin-top: 28px; max-width: 60ch; }
 .art__cover-wrap { margin-top: clamp(-200px, -13vw, -100px); position: relative; }
 .art__cover { aspect-ratio: 16 / 8; max-height: 640px; }

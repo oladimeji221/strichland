@@ -11,7 +11,7 @@ const tiles = computed(() => {
     { k: 'articles', icon: 'doc', n: ins.filter((a) => a.published).length, label: 'Published articles', sub: `${ins.filter((a) => !a.published).length} drafts` },
     { k: 'team', icon: 'users', n: team.filter((m) => !m.hidden).length, label: 'People on the team page', sub: `${team.filter((m) => m.hidden).length} hidden` },
     { k: 'jobs', icon: 'briefcase', n: jobs.filter((j) => j.open).length, label: 'Open roles', sub: `${jobs.length} in total` },
-    { k: 'inbox', icon: 'inbox', n: state.unread, label: 'Unread messages', sub: 'Enquiries & applications' },
+    { k: 'inbox', icon: 'inbox', n: state.unread, label: 'Unread messages', sub: state.pendingComments ? `+ ${state.pendingComments} comment${state.pendingComments === 1 ? '' : 's'} to approve` : 'Enquiries & applications' },
   ]
 })
 const recent = computed(() => [...(c.value.insights || [])].sort((a, b) => (a.date < b.date ? 1 : -1)).slice(0, 4))

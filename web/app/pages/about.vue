@@ -19,6 +19,7 @@ const open = ref(0)
     </PageHero>
 
     <section class="section story">
+      <LawArt name="column" class="la-r la-t" />
       <div class="wrap grid-2">
         <div>
           <p class="eyebrow" v-reveal>Our story</p>
@@ -50,6 +51,7 @@ const open = ref(0)
     </section>
 
     <section class="section values">
+      <LawArt name="scales" class="la-l la-b" />
       <div class="wrap values__grid">
         <div class="values__head">
           <p class="eyebrow" v-reveal>Our values</p>
@@ -86,6 +88,7 @@ const open = ref(0)
     </section>
 
     <section class="section community">
+      <LawArt name="portico" class="la-r la-b" />
       <div class="wrap grid-2">
         <figure class="media community__img" v-reveal:clip><img :src="outreach" alt="Community outreach supported by the firm" loading="lazy" width="1024" height="683" /></figure>
         <div>

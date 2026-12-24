@@ -3,7 +3,7 @@ import { libraryDesks } from '~/content/images'
 
 usePage({
   title: 'Our Lawyers & Team | Strichland Law Practice, Lagos',
-  description: 'Meet the partners, lawyers and staff of Strichland Law Practice in Ikeja GRA, Lagos — led by Managing Partner Adepeju Jaiyeoba.',
+  description: 'Meet the partners, lawyers and staff of Strichland Law Practice in Ikeja GRA, Lagos, led by Managing Partner Adepeju Jaiyeoba.',
   path: '/team',
   crumbs: [{ name: 'Our team', path: '/team' }],
 })
@@ -19,7 +19,7 @@ const member = ref(null)
 
 <template>
   <div>
-    <PageHero eyebrow="Our team" :crumbs="[{ name: 'Our team' }]" lead="Diverse backgrounds, qualifications and experience — one team, working together to achieve success for our clients.">
+    <PageHero eyebrow="Our team" :crumbs="[{ name: 'Our team' }]" lead="Diverse backgrounds, qualifications and experience. One team, working together to achieve success for our clients.">
       <span class="ln"><span>The people behind</span></span><span class="ln"><span><em>the results.</em></span></span>
     </PageHero>
 
@@ -41,6 +41,7 @@ const member = ref(null)
     </section>
 
     <section class="section--tight dark join">
+      <LawArt name="books" class="la-r la-m" />
       <div class="grid-bg" aria-hidden="true" />
       <div class="wrap join__in">
         <figure class="media join__img" v-reveal:clip><img :src="libraryDesks" alt="" loading="lazy" width="1024" height="846" /></figure>

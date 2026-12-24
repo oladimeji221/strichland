@@ -41,6 +41,7 @@ watch([q, cat], () => {
     </PageHero>
 
     <section class="section res">
+      <LawArt name="books" class="la-r la-b" />
       <div class="wrap">
         <div class="res__bar">
           <label class="res__search">

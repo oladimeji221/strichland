@@ -33,7 +33,7 @@ const updated = '23 December 2026'
           <ul>
             <li>To respond to your enquiry and arrange a consultation.</li>
             <li>To assess job applications.</li>
-            <li>To send our newsletter, if you asked for it — every issue includes a way to unsubscribe.</li>
+            <li>To send our newsletter, if you asked for it. Every issue includes a way to unsubscribe.</li>
             <li>To keep this website secure and improve how it works.</li>
           </ul>
           <p>We rely on your consent, on steps you ask us to take before entering into an engagement, and on our legitimate interest in running a secure website.</p>

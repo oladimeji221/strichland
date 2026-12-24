@@ -43,7 +43,7 @@ const pad = (n) => String(n).padStart(2, '0')
 <template>
   <header class="hd" :class="{ 'is-scrolled': scrolled, 'is-hidden': hidden, 'is-open': open }">
     <div class="hd__bar wrap">
-      <NuxtLink to="/" class="hd__logo" aria-label="Strichland Law Practice — home"><Logo light /></NuxtLink>
+      <NuxtLink to="/" class="hd__logo" aria-label="Strichland Law Practice home"><Logo light /></NuxtLink>
 
       <nav class="hd__nav" aria-label="Main">
         <div v-for="n in nav" :key="n.to" class="hd__item" :class="{ 'has-mega': n.mega, 'mega-off': megaOff }">
@@ -136,7 +136,7 @@ const pad = (n) => String(n).padStart(2, '0')
 .mm { position: fixed; inset: 0; z-index: 1; background: var(--night); clip-path: circle(0 at calc(100% - 48px) 48px); transition: clip-path 0.9s var(--ease-in-out), visibility 0s 0.9s; visibility: hidden; }
 .is-open .mm { clip-path: circle(150% at calc(100% - 48px) 48px); visibility: visible; transition: clip-path 0.9s var(--ease-in-out); }
 .mm__inner { height: 100%; display: flex; flex-direction: column; justify-content: space-between; padding-top: 120px; padding-bottom: 40px; overflow-y: auto; }
-.mm__link { display: block; overflow: hidden; font-size: clamp(36px, 10vw, 56px); line-height: 1.15; letter-spacing: -0.04em; font-weight: 500; }
+.mm__link { display: block; overflow: hidden; font-size: clamp(36px, 10vw, 56px); line-height: 1.15; letter-spacing: -0.03em; font-weight: 500; }
 .mm__link span { display: inline-block; transform: translateY(105%); transition: transform 0.8s var(--ease); }
 .is-open .mm__link span { transform: none; transition-delay: calc(0.3s + var(--i) * 0.05s); }
 .mm__link.router-link-exact-active span { color: var(--lime); }

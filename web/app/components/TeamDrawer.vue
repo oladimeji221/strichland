@@ -27,7 +27,7 @@ const paragraphs = computed(() => (model.value?.bio || '').split(/\n{2,}/).filte
   <Teleport to="body">
     <Transition name="td">
       <div v-if="model" class="td" @click.self="close">
-        <aside ref="panel" class="td__panel" role="dialog" aria-modal="true" :aria-label="`${model.name} — profile`" tabindex="-1">
+        <aside ref="panel" class="td__panel" role="dialog" aria-modal="true" :aria-label="`${model.name}, profile`" tabindex="-1">
           <button class="td__close" aria-label="Close profile" @click="close"><Icon name="close" /></button>
           <div class="td__head">
             <div class="td__photo"><img v-if="model.photo" :src="asset(model.photo)" :alt="model.name" /></div>

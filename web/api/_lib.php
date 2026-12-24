@@ -84,6 +84,19 @@ function load_content(): array {
     return $content;
 }
 
+/** Article comments: storage/comments.json, first filled from the comments migrated from WordPress. */
+function load_comments(): array {
+    $all = read_json('comments.json', null);
+    if ($all === null) {
+        $all = [];
+        foreach ([__DIR__ . '/_seed-comments.json', dirname(__DIR__) . '/seed/comments.json'] as $file) {
+            if (is_file($file)) { $all = json_decode((string) file_get_contents($file), true) ?: []; break; }
+        }
+        write_json('comments.json', $all);
+    }
+    return $all;
+}
+
 // ── request helpers ──────────────────────────────────────────────────────────
 function client_ip(): string { return substr((string) ($_SERVER['REMOTE_ADDR'] ?? '0'), 0, 64); }
 

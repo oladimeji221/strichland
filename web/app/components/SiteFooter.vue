@@ -25,15 +25,15 @@ const socials = computed(() => [
         </div>
         <div class="ft__nl" v-reveal="120">
           <p class="mono ft__label">Newsletter</p>
-          <p class="ft__nltext">Legal updates, regulatory roundups and firm news — a few times a year.</p>
+          <p class="ft__nltext">Legal updates, regulatory roundups and firm news, a few times a year.</p>
           <NewsletterForm />
         </div>
       </div>
 
       <div class="ft__cols">
         <div class="ft__col ft__brand">
-          <NuxtLink to="/" aria-label="Strichland Law Practice — home" class="ft__logo"><Logo light /></NuxtLink>
-          <p class="muted">World-class legal practice from Ikeja GRA, Lagos — for businesses, individuals, start-ups and NGOs.</p>
+          <NuxtLink to="/" aria-label="Strichland Law Practice home" class="ft__logo"><Logo light /></NuxtLink>
+          <p class="muted">World-class legal practice from Ikeja GRA, Lagos, for businesses, individuals, start-ups and NGOs.</p>
           <div class="ft__social">
             <a v-for="s in socials" :key="s.key" :href="contact.socials[s.key]" target="_blank" rel="noopener" :aria-label="s.label"><Icon :name="s.key" /></a>
           </div>
@@ -75,7 +75,7 @@ const socials = computed(() => [
 <style scoped>
 .ft { position: relative; overflow: hidden; padding: clamp(90px, 10vw, 150px) 0 30px; }
 .ft__top { display: grid; grid-template-columns: 1.4fr 1fr; gap: clamp(40px, 6vw, 100px); align-items: end; padding-bottom: clamp(60px, 7vw, 100px); border-bottom: 1px solid var(--line-d); }
-.ft__big { font-size: clamp(34px, 4.4vw, 68px); line-height: 1.04; letter-spacing: -0.04em; font-weight: 500; margin: 0 0 40px; max-width: 17ch; }
+.ft__big { font-size: clamp(34px, 4.4vw, 68px); line-height: 1.04; letter-spacing: -0.03em; font-weight: 500; margin: 0 0 40px; max-width: 17ch; }
 .ft__big em { font-size: 1.05em; }
 .ft__btns { display: flex; flex-wrap: wrap; gap: 14px; }
 .ft__label { color: var(--lime); margin: 0 0 18px; }
