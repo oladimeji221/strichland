@@ -146,10 +146,10 @@ onMounted(() => {
     <div class="wrap hero__inner">
       <div class="hero__copy">
         <h1 class="hero__title">
-          <span class="hero__kicker"><i />Strichland Law Practice · Lagos law firm</span>
           <span class="hero__line"><span>Law.</span></span>
           <span class="hero__line"><span>Strategy.</span></span>
           <span class="hero__line"><span><em>Results.</em></span></span>
+          <span class="hero__kicker"><i />Strichland Law Practice · Lagos law firm</span>
         </h1>
         <p class="hero__lead">Your trusted legal partner for complex business and personal matters. We combine expertise, integrity and strategic thinking so you can move forward with confidence.</p>
         <div class="hero__cta">
@@ -170,20 +170,20 @@ onMounted(() => {
 </template>
 
 <style scoped>
-.hero { position: relative; min-height: 100svh; display: flex; flex-direction: column; justify-content: center; overflow: hidden; background: radial-gradient(120% 90% at 70% 40%, #0d221c 0%, var(--night) 62%); color: #e6efea; padding: 140px 0 0; isolation: isolate; }
+.hero { position: relative; min-height: 100svh; display: flex; flex-direction: column; justify-content: center; overflow: hidden; background: radial-gradient(120% 90% at 70% 40%, #0d221c 0%, var(--night) 62%); color: #e6efea; padding: 112px 0 0; isolation: isolate; }
 .hero__spot { position: absolute; inset: 0; z-index: -1; pointer-events: none; background: radial-gradient(520px circle at var(--mx, 70%) var(--my, 40%), rgba(95, 187, 98, 0.09), transparent 70%); }
 
 .hero__inner { display: grid; grid-template-columns: minmax(0, 0.95fr) 1.05fr; align-items: center; gap: clamp(20px, 4vw, 60px); flex: 1; }
 
 .hero__title { font-size: clamp(52px, 8vw, 132px); line-height: 0.98; letter-spacing: -0.035em; font-weight: 500; }
 .hero__kicker i { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--grad); margin-right: 12px; vertical-align: 1px; box-shadow: 0 0 12px rgba(168, 208, 62, 0.8); }
-.hero__kicker { display: block; font-family: var(--f-mono); font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; line-height: 1.4; color: var(--lime); font-weight: 400; margin-bottom: 22px; opacity: 0; transition: opacity 1s 0.3s; }
+.hero__kicker { display: block; font-family: var(--f-mono); font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; line-height: 1.4; color: var(--lime); font-weight: 400; margin-top: 26px; opacity: 0; transition: opacity 1s 0.9s; }
 .hero__line { display: block; overflow: hidden; padding-bottom: 0.06em; }
 .hero__line > span { display: inline-block; transform: translateY(105%); transition: transform 1.3s var(--ease); }
-.hero__line:nth-child(3) > span { transition-delay: 0.08s; }
-.hero__line:nth-child(4) > span { transition-delay: 0.16s; }
+.hero__line:nth-child(2) > span { transition-delay: 0.08s; }
+.hero__line:nth-child(3) > span { transition-delay: 0.16s; }
 .hero__title em { font-size: 1.08em; letter-spacing: -0.02em; }
-.hero__lead { margin: 36px 0 40px; max-width: 44ch; font-size: clamp(17px, 1.3vw, 20px); color: var(--muted-d); opacity: 0; transform: translateY(18px); transition: all 1.1s var(--ease) 0.45s; }
+.hero__lead { margin: 30px 0 38px; max-width: 44ch; font-size: clamp(17px, 1.3vw, 20px); color: var(--muted-d); opacity: 0; transform: translateY(18px); transition: all 1.1s var(--ease) 0.45s; }
 .hero__cta { display: flex; flex-wrap: wrap; gap: 14px; opacity: 0; transform: translateY(18px); transition: all 1.1s var(--ease) 0.6s; }
 
 .is-drawn .hero__lead, .is-drawn .hero__cta { opacity: 1; transform: none; }
@@ -261,7 +261,7 @@ onMounted(() => {
   .hero__proof li { padding-right: 10px; }
   .hero__proof li + li { padding-left: 12px; }
   .hero__proof b { font-size: 20px; }
-  .hero { padding-top: 110px; }
+  .hero { padding-top: 96px; }
   .hero__foot { display: none; }
   .hero { padding-bottom: 40px; }
   .hero__cta .btn { flex: 1 1 auto; justify-content: center; }
